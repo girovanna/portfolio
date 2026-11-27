@@ -104,6 +104,25 @@
             margin: 0 auto;
         }
 
+        /* Hero — vídeo de presentación (vertical, con play) */
+        .hero-video { max-width: 340px; margin: 0 auto; }
+        .hero-video video {
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            object-fit: cover;
+            border-radius: 16px;
+            display: block;
+            background: #000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+        .hero-video-note {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 10px;
+            letter-spacing: 0.02em;
+        }
+
         /* Buttons */
         .btn-group { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
         .btn {
@@ -437,7 +456,10 @@
                     </div>
                 </div>
                 <div class="hero-photo">
-                    <img src="assets/img/portada.jpg" alt="Anna Vergé · UGC Creator">
+                    <div class="hero-video">
+                        <video src="assets/videos/presentacion-anna.mp4" poster="assets/img/presentacion-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo de presentación de Anna Vergé, creadora UGC"></video>
+                        <div class="hero-video-note">▶ Mi vídeo de presentación · 33 s</div>
+                    </div>
                 </div>
             </div>
         </section>
