@@ -117,20 +117,26 @@
         }
 
         /* Buttons */
-        .cta-inline {
+        .cta-strip {
             text-align: center;
-            padding: 4px 0 30px;
-            font-size: 0.95rem;
-            color: var(--text-light);
+            margin-top: -16px;
+            padding: 0 0 10px;
         }
-        .cta-inline a {
+        .cta-strip a {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 100px;
+            background: var(--accent-light);
+            border: 1px solid var(--accent);
             color: var(--accent);
             font-weight: 600;
+            font-size: 0.85rem;
             text-decoration: none;
-            white-space: nowrap;
+            transition: all 0.2s;
         }
-        .cta-inline a:hover {
-            text-decoration: underline;
+        .cta-strip a:hover {
+            background: var(--accent);
+            color: #fff;
         }
         .btn-group { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
         .btn {
@@ -172,6 +178,28 @@
         }
         .about-lead strong { color: var(--text); }
         .about-lead a { color: var(--accent); text-decoration: underline; }
+        .about-list {
+            list-style: none;
+            padding: 0;
+            margin: 4px auto 18px;
+            max-width: 760px;
+            text-align: left;
+        }
+        .about-list li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        .about-list li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 700;
+        }
+        .about-list strong { color: var(--text); }
         .sub-cat {
             font-size: 1.15rem;
             font-weight: 700;
@@ -477,7 +505,7 @@
         <section class="metrics">
             <div class="metrics-grid">
                 <div class="metric">
-                    <div class="metric-num">29 marcas</div>
+                    <div class="metric-num">30 marcas</div>
                     <div class="metric-label">con las que he trabajado</div>
                 </div>
                 <div class="metric">
@@ -514,7 +542,7 @@
 
     <!-- CTA intermedio -->
     <div class="container">
-        <p class="cta-inline">¿Te vendría bien algo así para tu marca? <a href="#contacto">Trabajemos juntos →</a></p>
+        <div class="cta-strip"><a href="#contacto">Trabajemos juntos →</a></div>
     </div>
 
     <!-- BEAUTY — subdividida -->
@@ -554,7 +582,7 @@
 
     <!-- CTA intermedio -->
     <div class="container">
-        <p class="cta-inline">¿Te vendría bien algo así para tu marca? <a href="#contacto">Trabajemos juntos →</a></p>
+        <div class="cta-strip"><a href="#contacto">Trabajemos juntos →</a></div>
     </div>
 
     <!-- EXPERIENCIAS -->
@@ -591,7 +619,7 @@
 
     <!-- CTA intermedio -->
     <div class="container">
-        <p class="cta-inline">¿Te vendría bien algo así para tu marca? <a href="#contacto">Trabajemos juntos →</a></p>
+        <div class="cta-strip"><a href="#contacto">Trabajemos juntos →</a></div>
     </div>
 
     <!-- HOME -->
@@ -615,9 +643,14 @@
     <div class="container">
         <section class="about">
             <h2 class="section-title">Sobre mí</h2>
-            <p class="about-lead">Soy Anna, creadora UGC en Barcelona. Llevo un año creando contenido para marcas de belleza y lifestyle, y he trabajado con más de 15 — Bioderma, Garnier, Klorane, Primor, Flormar, Cocunat o Fitlovas, entre otras — haciendo campañas para anuncios, no solo para redes.</p>
-            <p class="about-lead">Mi objetivo con cada vídeo es que <strong>parezca la recomendación de una amiga, no un anuncio</strong>, sin sobreactuación ni filtros que disfracen el producto. Por eso funciona en paid ads: quien lo ve no siente que le están vendiendo.</p>
-            <p class="about-lead">Trabajo con <strong>brief claro y entrega en 3-5 días</strong>. Todo el material — vídeo completo, raw y fotos — se entrega <strong>etiquetado y organizado</strong>, listo para que la marca lo use sin esfuerzo. Grabo en <strong>español, inglés y catalán</strong>, así que el mismo contenido puede servir para varios mercados sin duplicar producción.</p>
+            <p class="about-lead">Soy Anna, creadora UGC en Barcelona. Un año creando contenido para marcas de belleza y lifestyle, casi siempre <strong>para anuncios</strong>, no solo para redes.</p>
+            <ul class="about-list">
+                <li><strong>Que parezca la recomendación de una amiga, no un anuncio.</strong> Sin sobreactuación ni filtros que disfracen el producto — por eso funciona en paid ads.</li>
+                <li><strong>Brief claro y entrega en 3-5 días.</strong></li>
+                <li><strong>Todo el material organizado:</strong> vídeo completo, raw y fotos, etiquetado y listo para publicar, editar o guardar sin trabajo extra.</li>
+                <li><strong>Español, inglés y catalán:</strong> el mismo contenido sirve para varios mercados sin duplicar producción.</li>
+                <li><strong>30 marcas</strong> — Bioderma, Garnier, Klorane, Primor, Flormar, Cocunat, Fitlovas, entre otras.</li>
+            </ul>
             <p class="about-lead">Si buscas contenido que se entienda, se sienta real y se pueda usar en anuncios, <a href="mailto:annavg.ugc@gmail.com?subject=Colaboraci%C3%B3n%20UGC">escríbeme</a> y te paso ideas para tu marca.</p>
         </section>
     </div>
